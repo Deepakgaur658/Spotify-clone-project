@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spotify Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="#">
+        <img src="Spotify.png" alt="Spotify logo" class="brand__img" />
+        <span class="brand__text">Spotify</span>
+      </a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+      <ul id="nav-menu" class="nav__menu">
+        <li><a href="#" class="nav__link">Home</a></li>
+        <li><a href="#" class="nav__link">About</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- ================================ -->
+  
+
+  <main class="container">
+    <section class="banner" aria-label="Playlist banner">
+        <img src="/generated-image.png" alt="" >
+      <div class="banner__overlay">
+        <h1 class="banner__title">DN — Playlist</h1>
+        <ul class="tracks" role="list">
+          <li>
+            <button class="track" type="button" onclick="song1()" >
+              <img src="song1" alt="Kitni Bechain Hoke cover" class="track__img" />
+              <span class="track__title">Kitni Bechain Hoke</span>
+            </button>
+          </li>
+          <li>
+            <button class="track" type="button" onclick="song2()">
+              <img src="image/img" alt="Another Song cover" class="track__img" />
+              <span class="track__title">Dil Ka Jo Haal Hai</span>
+            </button>
+          </li>
+          <li>
+            <button class="track" type="button" onclick="song3()">
+              <img src="image/img2" alt="Another Song cover" class="track__img" />
+              <span class="track__title"> Guzarish | Ghajini feat.</span>
+            </button>
+          </li>
+          <li>
+            <button class="track" type="button" onclick="song4()">
+              <img src="image/img3" alt="Another Song cover" class="track__img" />
+              <span class="track__title">Saiyaara (1980) Ft.</span>
+            </button>
+          </li>
+          <li>
+            <button class="track" type="button" onclick="song5()">
+              <img src="image/img4" alt="Another Song cover" class="track__img" />
+              <span class="track__title">Bol Na Halke Halke |</span>
+            </button>
+          </li>
+          <li>
+            <button class="track" type="button" onclick="song6()">
+              <img src="image/img5" alt="Another Song cover" class="track__img" />
+              <span class="track__title">Jiya Dhadak Dhadak Jaye</span>
+            </button>
+          </li>
+          <li>
+            <button class="track" type="button" onclick="song7()">
+              <img src="image/img6" alt="Another Song cover" class="track__img" />
+              <span class="track__title">Tose Naina Lage</span>
+            </button>
+          </li>
+          <li>
+            <button class="track" type="button" onclick="song8()">
+              <img src="image/img7" alt="Another Song cover" class="track__img" />
+              <span class="track__title">Tere Bin Lyrical - Bas Ek Pal</span>
+            </button>
+          </li>
+          <li>
+            <button class="track" type="button" onclick="song9()">
+              <img src="image/img8" alt="Another Song cover" class="track__img" />
+              <span class="track__title">Isq Risk | Full Song</span>
+            </button>
+          </li>
+          <li>
+            <button class="track" type="button" onclick="song10()">
+              <img src="image/img9" alt="Another Song cover" class="track__img" />
+              <span class="track__title">Teri Deewani - Kailash Kher</span>
+            </button>
+          </li>
+          <li>
+            <button class="track" type="button" onclick="song11()">
+              <img src="image/img10" alt="Another Song cover" class="track__img" />
+              <span class="track__title">Itna Na Mujhse Tu Pyaar Badha</span>
+            </button>
+          </li>
+          <li>
+            <button class="track" type="button" onclick="song12()">
+              <img src="image/img11" alt="Another Song cover" class="track__img" />
+              <span class="track__title">O Mere Dil Ke Chain</span>
+            </button>
+          </li>
+          <!-- Add more <li>...</li> -->
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="player" aria-label="Player controls">
+    <input class="player__seek" id="playseek" type="range" min="0" max="100" value="0" aria-label="Seek" />
+    <div class="player__controls">
+      <button class="player__btn" type="button" aria-label="Previous" onclick="prevSong()">
+        <img src="/backward-solid-full.svg" alt="" aria-hidden="true" />
+      </button>
+      <button class="player__btn player__btn--primary" type="button" id="playbtn" aria-label="Play/Pause" onclick="player__controls()">
+        <img src="play-solid-full.svg" alt="" aria-hidden="true" id="playicon" />
+      </button>
+      <button class="player__btn" type="button" aria-label="Next" onclick="nextSong()">
+        <img src="/fast forward.svg" alt="" aria-hidden="true" /> 
+      </button>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
